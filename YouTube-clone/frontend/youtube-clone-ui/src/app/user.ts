@@ -1,0 +1,36 @@
+import { HttpClient } from '@angular/common/http';
+import { inject, Injectable } from '@angular/core';
+import { Observable } from 'rxjs';
+
+@Injectable({
+  providedIn: 'root',
+})
+export class User {
+  private userId = '';
+  private httpClient = inject(HttpClient);
+
+  subscribeToUser(userId: string): Observable<boolean> {
+    return this.httpClient.post<boolean>(
+      'http://localhost:8080/api/user/subscribe/' + userId,
+      null
+    );
+  }
+  registerUser() {
+    this.httpClient
+      .get('http://localhost:8080/api/user/register', {
+        responseType: 'text',
+      })
+      .subscribe((data) => {
+        this.userId = data;
+      });
+  }
+  getUserId(): string {
+    return this.userId;
+  }
+  UnSubscribeToUser(userId: string): Observable<boolean> {
+    return this.httpClient.post<boolean>(
+      'http://localhost:8080/api/user/unSubscribe/' + userId,
+      null
+    );
+  }
+}

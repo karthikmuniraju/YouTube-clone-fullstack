@@ -1,0 +1,19 @@
+.featured-container {
+  margin: 16px;
+}
+
+.video-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between; /* space between cards */
+  gap: 20px; /* spacing between rows */
+  padding: 20px; /* like fxLayoutGap="12px grid" */
+}
+
+.video-item {
+  flex: 0 0 30%; /* each card takes 30% width */
+
+  border-radius: 8px;
+
+  overflow: hidden; /* optional */
+}

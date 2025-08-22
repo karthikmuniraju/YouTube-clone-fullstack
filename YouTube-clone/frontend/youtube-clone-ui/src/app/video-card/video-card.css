@@ -1,0 +1,12 @@
+.example-card {
+  flex: 0 0 30%; /* each card takes 30% width */
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.example-header-image {
+  background-image: url("https://material.angular.dev/assets/img/examples/shiba1.jpg");
+  background-size: cover;
+}

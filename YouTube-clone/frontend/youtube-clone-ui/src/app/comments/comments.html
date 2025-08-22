@@ -1,0 +1,38 @@
+<form class="example-form" [formGroup]="commentsForm">
+  <mat-form-field class="example-full-width" appearance="outline">
+    <mat-label>Leave a comment</mat-label>
+    <textarea
+      matInput
+      [formControlName]="'comment'"
+      placeholder="Share your thoughts"
+    >
+    </textarea>
+  </mat-form-field>
+
+  <div class="comment-actions">
+    <button mat-button type="button">CANCEL</button>
+    <button mat-button color="primary" type="submit" (click)="postComment()">
+      COMMENT
+    </button>
+  </div>
+</form>
+
+<mat-divider></mat-divider>
+
+<div class="view-comments" *ngFor="let comment of commentsDto">
+  <div fxLayout="row">
+    <div fxFlex="50%">
+      <mat-card-header>
+        <div matCardAvatar class="example-header-image"></div>
+        <a matCardTitle class="comment-author" routerLink="">User</a>
+        <p matCardSubtitle>1 Month Ago</p>
+      </mat-card-header>
+    </div>
+    <div fxFlex="50%" class="delete-comment" fxFlexAlign="end">
+      <button mat-icon-button>
+        <mat-icon>delete</mat-icon>
+      </button>
+    </div>
+  </div>
+  <div>{{comment.commentText}}</div>
+</div>

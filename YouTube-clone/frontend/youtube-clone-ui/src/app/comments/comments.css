@@ -1,0 +1,45 @@
+.comment-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  color: #606060;
+}
+
+.comment-text {
+  margin-left: 48px; /* aligns with avatar */
+  margin-top: 4px;
+}
+.example-form {
+  min-width: 150px;
+  max-width: 500px;
+  width: 100%;
+}
+.example-full-width {
+  width: 100%;
+}
+.example-header-image {
+  background-image: url("https://yt3.ggpht.com/ytc/AAUvwnjuYQrnTYr-sXVEBvCAmtT4nxF-3yhh5KnP0W6xmQ=s176-c-k-c0x00ffffff-no-rj");
+  background-size: cover;
+}
+.comment-author {
+  padding-top: 10px;
+  font-weight: lighter;
+  font-size: medium;
+  text-decoration: none;
+}
+.delete-comment {
+  padding-bottom: 15px;
+}
+.view-comments {
+  padding-top: 5px;
+}

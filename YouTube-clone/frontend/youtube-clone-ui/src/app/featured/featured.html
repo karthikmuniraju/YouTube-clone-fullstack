@@ -1,0 +1,9 @@
+<div class="featured-container">
+  <h3>Featured Videos</h3>
+</div>
+
+<div class="video-grid">
+  <div class="video-item" *ngFor="let featuredVideos of featuredVideos">
+    <app-video-card [video]="featuredVideos"></app-video-card>
+  </div>
+</div>
